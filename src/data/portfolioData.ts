@@ -1,5 +1,5 @@
 import type {
-  ArchLayer, CertificationItem, CompetencyItem, EducationItem,
+  CertificationItem, CompetencyItem, EducationItem,
   ExperienceItem, Kpi, StackRow, VentureItem,
 } from '../types/portfolio';
 
@@ -217,13 +217,6 @@ export const AWARDS: string[] = [
 export const MEMBERSHIPS: string[] = [
   'UIU Data Science Club', 'UIU Marketing Forum', 'UIU Entrepreneurship Development Forum',
   'UIU Debate Club', 'Scholars College Debate Association',
-];
-
-export const ARCH_LAYERS: ArchLayer[] = [
-  { name: 'Ingestion & Integration', purpose: 'CRM, ERP, web telemetry and procurement feeds land on an event spine; CDC captures operational deltas.', technologies: ['Apache Kafka / Redpanda', 'Debezium CDC', 'REST / GraphQL edge'] },
-  { name: 'Lakehouse & Governance', purpose: 'Unified batch + stream storage with columnar analytics, row-level security, and lineage.', technologies: ['PostgreSQL 16 + Citus', 'Apache Iceberg / S3', 'Valkey cache', 'dbt-core'] },
-  { name: 'Intelligence Layer', purpose: 'Forecasting, segmentation, and LLM copilots for proposal synthesis — shipped with eval harnesses.', technologies: ['scikit-learn / XGBoost', 'PyTorch', 'Enterprise LLMs (vLLM)', 'MLflow'] },
-  { name: 'Decisioning & Delivery', purpose: 'Executive BI surfaces, automated narrative generation, and SLO-monitored delivery.', technologies: ['Apache Superset / Metabase', 'OpenTelemetry', 'Prometheus · Grafana · Tempo'] },
 ];
 
 export const PIPELINE_STEPS: string[] = [
