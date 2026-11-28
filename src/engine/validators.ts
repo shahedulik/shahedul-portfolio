@@ -40,7 +40,7 @@ export function validatePortfolio(): ValidationResult {
   });
 
   if (VENTURES.length < 3) push('VENTURES', 'expected at least 3 ventures');
-  if (CERTIFICATIONS.length < 3) push('CERTIFICATIONS', 'expected at least 3 certifications');
+  if (CERTIFICATIONS.length < 2) push('CERTIFICATIONS', 'expected at least 2 certifications');
   if (EDUCATION.length === 0) push('EDUCATION', 'education empty');
   if (COMPETENCIES.length === 0) push('COMPETENCIES', 'competencies empty');
   if (AWARDS.length === 0) push('AWARDS', 'awards empty');

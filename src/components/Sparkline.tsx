@@ -1,18 +1,37 @@
-export default function Sparkline({ points, stroke = '#4CC9F0' }: { points: number[]; stroke?: string }) {
-  const w = 220;
-  const h = 56;
-  const pad = 4;
-  const min = Math.min(...points);
-  const max = Math.max(...points);
-  const span = max - min || 1;
-  const step = (w - pad * 2) / (points.length - 1);
-  const coords = points.map((p, i) => [pad + i * step, h - pad - ((p - min) / span) * (h - pad * 2)] as const);
-  const d = coords.map(([x, y], i) => `${i === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`).join(' ');
-  const area = `${d} L${(w - pad).toFixed(1)},${h - pad} L${pad},${h - pad} Z`;
+const MONTHS = ['Dec', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov'];
+
+export default function Sparkline({ points }: { points: number[] }) {
+  const indexed = points.map((p) => (p / points[0]) * 100);
+  const w = 720;
+  const h = 188;
+  const padL = 28;
+  const padR = 36;
+  const padT = 22;
+  const padB = 32;
+  const min = Math.min(...indexed);
+  const max = Math.max(...indexed);
+  const yPad = (max - min) * 0.18 || 8;
+  const y0 = min - yPad;
+  const y1 = max + yPad;
+  const innerW = w - padL - padR;
+  const innerH = h - padT - padB;
+  const xAt = (i: number) => padL + (indexed.length === 1 ? innerW / 2 : (i / (indexed.length - 1)) * innerW);
+  const yAt = (v: number) => padT + (1 - (v - y0) / (y1 - y0)) * innerH;
+  const d = indexed.map((v, i) => `${i === 0 ? 'M' : 'L'}${xAt(i).toFixed(1)},${yAt(v).toFixed(1)}`).join(' ');
+  const last = indexed[indexed.length - 1];
+  const lastIndex = indexed.length - 1;
+
   return (
-    <svg viewBox={`0 0 ${w} ${h}`} className="w-full h-14" role="img" aria-label="trend sparkline">
-      <path d={area} fill={stroke} opacity={0.12} />
-      <path d={d} fill="none" stroke={stroke} strokeWidth={2} strokeLinecap="round" />
+    <svg viewBox={`0 0 ${w} ${h}`} className="block w-full h-auto" role="img" aria-label={`Illustrative pipeline index, 100 at month 0, ending at ${Math.round(last)}`}>
+      <path d={d} fill="none" stroke="#8fb2c6" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
+      {indexed.map((v, i) => (
+        <text key={`${MONTHS[i] ?? i}-${v}`} x={xAt(i)} y={h - 10} textAnchor="middle" fill="#c5d4df" fontSize="11" fontFamily="Fraunces, Georgia, Times New Roman, serif">
+          {MONTHS[i] ?? String(i + 1)}
+        </text>
+      ))}
+      <text x={xAt(lastIndex)} y={yAt(last) - 8} textAnchor="end" fill="#e6edf1" fontSize="12" fontFamily="Fraunces, Georgia, Times New Roman, serif">
+        {Math.round(last)}
+      </text>
     </svg>
   );
 }

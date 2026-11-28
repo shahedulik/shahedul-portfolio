@@ -8,7 +8,7 @@ export const PROFILE = {
   headline: 'Business Intelligence Analyst',
   title: 'Business Intelligence Analyst & Business Development Manager',
   summary:
-    'Data-trained Business Intelligence Analyst & BDM adept at combining predictive analytics, market research, and sales engineering to unlock enterprise profitability. Certified Data Analyst with hands-on experience in machine learning, pipeline modeling, and multi-channel outreach optimization. Leverages technical data expertise to incubate AI solutions providers (LLMs & AI agents), execute 150+ public sector RFP submissions, and structure strategic joint ventures. Skilled at translating complex data assets into actionable business strategies and alignment across executive stakeholders.',
+    'Data-trained Business Intelligence Analyst & BDM adept at combining predictive analytics, market research, and sales engineering to unlock enterprise profitability. Certified Data Analyst with hands-on experience in machine learning, pipeline modeling, and multi-channel outreach optimization. Leverages technical data expertise to incubate AI solutions providers, execute 150+ public sector RFP submissions, and structure strategic joint ventures. Skilled at translating complex data assets into actionable business strategies and alignment across executive stakeholders.',
   email: 'shahedulik6904@gmail.com',
   phone: '+880 1979-071285',
   phoneRaw: '+8801979071285',
@@ -16,47 +16,79 @@ export const PROFILE = {
 };
 
 export const KPIS: Kpi[] = [
-  { label: 'Public-sector RFP submissions', value: 150, suffix: '+', trend: '▲ US federal & state pipelines', context: 'Procurement proposals produced at UPSKILL Consultancy NYC' },
-  { label: 'Client base expansion in 60 days', value: 30, suffix: '%+', trend: '▲ HRMS / LMS book of business', context: 'Multi-channel GTM across 10+ SME verticals, US Tri-State area' },
-  { label: 'Strategic Joint Ventures structured', value: 5, trend: '▲ VOSB & WOSB set-asides', context: 'JV architecture to expand contract bidding eligibility' },
-  { label: 'Monthly market-share target attained', value: 120, suffix: '%', trend: '▲ +20% over plan, month over month', context: 'AU PropTech software pipeline at PREZIO Australia' },
-  { label: 'Daily cold-outreach capacity', value: 500, suffix: '+', trend: '▲ Pipeline velocity engine', context: 'B2B retail prospecting at SKYTECH Solution' },
-  { label: 'Ventures incubated', value: 3, trend: '▲ Founder / architect seat', context: 'Aetheria Alliance · Insight AI · Oddlogy (iDEA/BCC funded)' },
+  {
+    label: 'Public-sector RFP submissions',
+    value: 150,
+    suffix: '+',
+    trend: '',
+    context: 'US public-sector contracts are pursued through formal proposals.\nSubmitted 150+ procurement proposals at Upskill Consultancy NYC.\n150+ US public-sector submissions on record.',
+  },
+  {
+    label: 'Client base expansion in 60 days',
+    value: 30,
+    suffix: '%+',
+    trend: '▲ +30% in 60 days',
+    context: 'The HRMS and LMS book needed a wider US Tri-State client base.\nRan a multi-channel go-to-market across 10+ SME verticals.\nClient base up 30% in 60 days.',
+  },
+  {
+    label: 'Strategic joint ventures structured',
+    value: 5,
+    trend: '',
+    context: 'Bidding as one firm limited which contracts could be pursued.\nStructured 5 joint ventures (MOBE & SBE) at Upskill Consultancy NYC.\nWider bidding capacity and contract eligibility.',
+  },
+  {
+    label: 'Monthly sales target attained 120%',
+    value: 120,
+    suffix: '%',
+    trend: '▲ +20% over plan, each month',
+    context: 'Prezio Australia measured results against a monthly sales target.\nLead generation and value-driven pitches on the AU PropTech pipeline.\n120% of plan each month. The 20% over plan is not compounded.',
+  },
+  {
+    label: 'Daily cold-outreach capacity',
+    value: 500,
+    suffix: '+',
+    trend: '',
+    context: 'Skytech needed daily outbound capacity for retail prospects.\nCold calls into the sales pipeline.\nCapacity of 500+ calls per day.',
+  },
+  {
+    label: 'Ventures incubated',
+    value: 3,
+    trend: '',
+    context: 'Founder-led work sat beside employed roles.\nFounded Aetheria Alliance, Insight AI Consultancy, and Upskill Academia 501(c)(3).\nLeather-manufacturing infrastructure with MVP and go-to-market on track; enterprise software and AI agents; grant impact frameworks.',
+  },
 ];
 
 export const PIPELINE_INDEX = [42, 48, 55, 61, 58, 67, 74, 82, 90, 97, 104, 118];
 
 export const ATTAINMENT = [
-  { label: 'PREZIO AU — sales target vs plan', pct: 120 },
-  { label: 'UPSKILL NYC — client growth vs 60-day plan', pct: 130 },
-  { label: 'RFP submission cadence vs quarterly plan', pct: 112 },
-  { label: 'Outreach SLA adherence (500/day engine)', pct: 96 },
+  { label: 'Prezio Australia — monthly sales target', pct: 120 },
+  { label: 'Upskill Consultancy NYC — client-base growth in 60 days', pct: 30 },
 ];
 
 export const COMPETENCIES: CompetencyItem[] = [
-  { title: 'Business Intelligence and Quality Analysis', detail: 'BI signal quality control, performance diagnostics, and decision-ready insight reporting.' },
-  { title: 'US Public Procurement & RFPs', detail: 'Proposal lifecycle execution, compliance mapping, and public-sector submission operations.' },
-  { title: 'Feature Engineering & Data Visualization', detail: 'Feature design for predictive workflows and clear dashboard storytelling for stakeholders.' },
-  { title: 'Revenue & Growth Analytics', detail: 'Conversion trend analysis, demand signal tracking, and growth-focused performance measurement.' },
-  { title: 'B2B Sales & Pipeline Management', detail: 'Pipeline hygiene, lead qualification, and cadence management across outbound channels.' },
-  { title: 'Cross-Functional & Operational Leadership', detail: 'Alignment across marketing, sales, and operations to execute delivery at scale.' },
+  { title: 'Business Intelligence and Quality Analysis', detail: '' },
+  { title: 'US Public Procurement & RFPs', detail: '150+ US public-sector submissions at Upskill Consultancy NYC.' },
+  { title: 'Feature Engineering & Data Visualization', detail: '' },
+  { title: 'Revenue & Growth Analytics', detail: 'Monthly sales target attained at 120% (+20% over plan, each month) at Prezio Australia.' },
+  { title: 'B2B Sales & Pipeline Management', detail: '' },
+  { title: 'Cross-Functional & Operational Leadership', detail: '' },
 ];
 
 export const EXPERIENCE: ExperienceItem[] = [
   {
     id: 'upskill-nyc',
     role: 'Business Development Manager',
-    company: 'UPSKILL CONSULTANCY NYC',
+    company: 'Upskill Consultancy NYC',
     location: 'New York, USA (Remote)',
     period: 'April 2026 – Present',
     bullets: [
       'Expanded the active HRMS and LMS client base by over 30% within 60 days via a multi-channel go-to-market strategy targeting 10+ SME verticals across the US Tri-State area.',
-      'Produced 150+ procurement proposals for the US public sector and organized 5 strategic Joint Ventures (VOSB & WOSB) to enhance bidding capacity and contract eligibility.',
-      'Founded and launched Insight AI Consultancy (enterprise LLMs & AI agents) and Upskill Academia 501(c)(3), creating data-driven impact frameworks to support grant funding.',
-      'Secured international Memoranda of Understanding with Swisscontact and Edgent LLC to foster strategic corporate growth.',
+      'Produced 150+ procurement proposals for the US public sector and organized 5 strategic Joint Ventures (MOBE & SBE) to enhance bidding capacity and contract eligibility.',
+      'Founded and launched Insight AI Consultancy (enterprise software and AI agents) and Upskill Academia 501(c)(3), creating data-driven impact frameworks to support grant funding.',
+      'Secured international Memoranda of Understanding with MetLife Bangladesh, Swisscontact, and Edgent LLC to foster strategic corporate growth.',
       'Established the Real Estate Property Preservation division; owned product packaging, branding, and user-onboarding collateral for key SaaS lines.',
     ],
-    tags: ['Enterprise LLMs', 'AI Agents', 'RFP Engineering', 'JV Structuring', 'GTM Strategy'],
+    tags: ['AI agents', 'RFP submissions', 'Joint ventures', 'GTM'],
   },
   {
     id: 'prezio-au',
@@ -126,43 +158,22 @@ export const EXPERIENCE: ExperienceItem[] = [
 
 export const VENTURES: VentureItem[] = [
   {
-    name: 'AETHERIA ALLIANCE',
+    name: 'Aetheria Alliance',
     role: 'Founder',
-    mission: 'Intelligent infrastructure for the future of leather manufacturing — advanced automation, integrated sensing systems, and data-driven operational control.',
-    highlights: [
-      'MVP development on track with Go-To-Market strategy',
-      'Engineered hardware + intelligent digital ecosystems',
-      'Measurable efficiency, reliability, and environmental accountability',
-    ],
+    mission: 'Intelligent infrastructure for leather manufacturing.',
+    highlights: ['MVP and go-to-market on track'],
   },
   {
-    name: 'INSIGHT AI CONSULTANCY',
-    role: 'Founder / Lead Architect',
-    mission: 'Enterprise LLM deployments and autonomous AI agents for workflow decisioning and BI transformation.',
-    highlights: [
-      'Custom LLM pipeline integration for enterprise clients',
-      'Business-intelligence transformation models',
-      'Launched under UPSKILL Consultancy NYC umbrella',
-    ],
+    name: 'Insight AI Consultancy',
+    role: 'Founder',
+    mission: 'Enterprise software and AI agents.',
+    highlights: ['Founded at Upskill Consultancy NYC'],
   },
   {
-    name: 'ODDLOGY',
-    role: 'Marketing Consultant',
-    mission: 'Study partner for university courses — crash courses and automated learning support for private-university students.',
-    highlights: [
-      'Startup funding by iDEA Project (Bangladesh Computer Council)',
-      'EdTech outreach architecture across university cohorts',
-      'Curriculum crash-course design & GTM analytics',
-    ],
-  },
-  {
-    name: 'TEAM APOSTROPHE',
-    role: 'Business Analyst & Market Researcher (CMO)',
-    mission: 'Business-competition startup; owns market research, business model, GTM, customer analysis, and content development across departments.',
-    highlights: [
-      'Interconnected department quality control for fast delivery',
-      'Market research & customer analysis ownership',
-    ],
+    name: 'Upskill Academia 501(c)(3)',
+    role: 'Founder',
+    mission: 'Grant impact frameworks.',
+    highlights: ['Founded at Upskill Consultancy NYC'],
   },
 ];
 
@@ -187,17 +198,16 @@ export const EDUCATION: EducationItem[] = [
 ];
 
 export const CERTIFICATIONS: CertificationItem[] = [
-  { title: 'Certified Data Analyst (CDA)', issuer: 'Center of Development of IT Professionals', year: '2026' },
-  { title: 'Machine Learning Specialization', issuer: 'Andrew Ng — DeepLearning.AI', year: '2025' },
+  { title: 'Certified Data Analyst (CDA)', issuer: 'Center Of Development of IT Professionals', year: '2026' },
   { title: 'Marketing & Branding Bootcamp', issuer: 'Human Development Network Bangladesh', year: '2025' },
 ];
 
 export const AWARDS: string[] = [
-  'Top 3 Startups from Bangladesh — First Capital Startup Nation 2026',
+  'Top 10 Startups from Bangladesh — First Capital Startup Nation 2026',
   'FLP — North South University Startup Next, Cohort 4',
   'Semi-Finalist — SUST Omni-Start 1.0',
   'Finalist — Gazipur Debate Competition 2023',
-  'Startup Funding for Oddlogy — iDEA Project, Bangladesh Computer Council (BCC)',
+  'Startup funding — Innovation Design and Entrepreneurship Academy (IDEA) Project, Bangladesh Computer Council (BCC)',
   'Certificate of Completion — Cyber Invasion 25',
   'Selected Founder — University Innovation Hub Program',
   'Selected Member — Internship Program for Student Entrepreneurs, Accelerating Bangladesh',
@@ -217,7 +227,7 @@ export const ARCH_LAYERS: ArchLayer[] = [
 ];
 
 export const PIPELINE_STEPS: string[] = [
-  'Tender signal ingestion', 'Eligibility scoring (VOSB/WOSB)', 'LLM draft synthesis',
+  'Tender signal ingestion', 'Eligibility scoring', 'LLM draft synthesis',
   'Human red-team review', 'Submission & tracking', 'Win/loss feedback loop',
 ];
 

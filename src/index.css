@@ -355,6 +355,30 @@ body:has(.theme-light):not(:has(.gate-veil-root)) canvas[aria-hidden='true'] {
   font-size: 13px;
   color: var(--accent-steel-blue);
 }
+.audit-label {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  font-variant-caps: all-small-caps;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #d5e2ea;
+}
+.audit-figure {
+  font-variant-numeric: lining-nums tabular-nums;
+  font-weight: 500;
+}
+.audit-chip {
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  font-variant-caps: all-small-caps;
+  color: #d5e2ea;
+  border: 1px solid rgba(51, 86, 110, 0.7);
+  background: rgba(22, 34, 44, 0.6);
+  padding: 0.25rem 0.5rem;
+  border-radius: 2px;
+}
+.kpi-card-footer { min-height: 2.5rem; }
+
 @media (prefers-reduced-motion: reduce) {
   .theme-light, .theme-light * { scroll-behavior: auto; }
 }
