@@ -83,6 +83,20 @@ export default function AppHeader() {
               <a data-testid="header-cta" className={light ? 'header-cta btn-primary' : 'header-cta'} href={`mailto:${PROFILE.email}`}>
                 Book a 20-min call
               </a>
+              {PROFILE.linkedin.trim() ? (
+                <a
+                  data-testid="header-linkedin"
+                  href={PROFILE.linkedin}
+                  className={light ? 'btn-ghost header-cv whitespace-nowrap transition-colors' : 'whitespace-nowrap font-mono text-xs text-data underline-offset-4 hover:text-white hover:underline transition-colors'}
+                >
+                  LinkedIn
+                </a>
+              ) : null}
+              {PROFILE.scheduling.trim() ? (
+                <a data-testid="header-scheduling" className={light ? 'header-cta btn-primary' : 'header-cta'} href={PROFILE.scheduling}>
+                  Book a 20-min call
+                </a>
+              ) : null}
               <a
                 data-testid="download-cv"
                 href="/SHAH-CV.pdf"

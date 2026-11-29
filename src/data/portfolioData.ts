@@ -10,6 +10,8 @@ export const PROFILE = {
   summary:
     'Data-trained Business Intelligence Analyst & BDM adept at combining predictive analytics, market research, and sales engineering to unlock enterprise profitability. Certified Data Analyst with hands-on experience in machine learning, pipeline modeling, and multi-channel outreach optimization. Leverages technical data expertise to incubate AI solutions providers, execute 150+ public sector RFP submissions, and structure strategic joint ventures. Skilled at translating complex data assets into actionable business strategies and alignment across executive stakeholders.',
   email: 'shahedulik6904@gmail.com',
+  linkedin: '',
+  scheduling: '',
   phone: '+880 1979-071285',
   phoneRaw: '+8801979071285',
   location: 'Dhaka, Bangladesh',
@@ -144,7 +146,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     id: 'servisol',
     role: 'Junior Sales Representative',
-    company: 'SERVISOL ITES',
+    company: 'SERVISOLITES',
     location: 'United Kingdom market (Remote)',
     period: 'March 2024 – May 2024',
     bullets: [

@@ -1,5 +1,5 @@
 import SectionTitle from '../components/SectionTitle';
-import { CERTIFICATIONS, EDUCATION, MEMBERSHIPS } from '../data/portfolioData';
+import { AWARDS, CERTIFICATIONS, EDUCATION, MEMBERSHIPS, VENTURES } from '../data/portfolioData';
 
 export default function CredentialsView() {
   // Preserves education, certification, and membership copy and the three-band layout.
@@ -39,6 +39,28 @@ export default function CredentialsView() {
             <span key={m} className="t-label t-chip">{m}</span>
           ))}
         </div>
+      </div>
+
+      <div>
+        <h2 className="t-display text-lg font-bold mb-4">Ventures</h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          {VENTURES.map((v) => (
+            <div key={v.name} className="card p-5">
+              <h3 className="t-display font-bold">{v.name}</h3>
+              <div className="t-label mt-1">{v.role}</div>
+              <p className="t-body text-sm mt-2">{v.mission}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="card p-6">
+        <h2 className="t-display text-lg font-bold mb-3">Awards & Recognition</h2>
+        <ul className="t-body space-y-1 text-sm">
+          {AWARDS.map((award) => (
+            <li key={award}>· {award}</li>
+          ))}
+        </ul>
       </div>
     </div>
   );

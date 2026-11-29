@@ -39,6 +39,8 @@ export default function HeroLight() {
               View Resume <span aria-hidden="true">→</span>
             </a>
             <a className="btn-ghost" href={`mailto:${PROFILE.email}`}>Let&apos;s Chat</a>
+            {PROFILE.linkedin.trim() ? <a className="btn-ghost" href={PROFILE.linkedin}>LinkedIn</a> : null}
+            {PROFILE.scheduling.trim() ? <a className="btn-primary" href={PROFILE.scheduling}>Book a 20-min call</a> : null}
           </div>
           <p className="hero-availability">Available UTC+6 · Overlaps US EST 7pm–11pm weekdays</p>
         </div>
@@ -59,7 +61,7 @@ export default function HeroLight() {
             </button>
           </div>
           <div className="hero-partners-block">
-            <p className="hero-partners-label">Partnership</p>
+            <p className="hero-partners-label">Partnerships & Recognition</p>
             <ul className="hero-partners">
               {PARTNERS.map((name) => (
                 <li key={name}>{name}</li>

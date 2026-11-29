@@ -26,7 +26,7 @@ export default function TelemetryView() {
   return (
     <div className="space-y-8">
       <div>
-        <SectionTitle index="01" title="I Build & Ship Data-Systems" />
+        <SectionTitle index="01" title="I Build & Ship Data Systems" />
         <div className="max-w-[66ch] leading-relaxed">
           <p data-testid="hero-summary" className="text-sm text-mut">
             Certified Data Analyst with 150+ US public-sector RFP submissions and 5 strategic joint ventures (MOBE & SBE) that widen bidding capacity and contract eligibility. I combine predictive analytics, market research, and sales engineering to unlock enterprise profitability for clients across US, AU, UK, and BD.
@@ -36,7 +36,7 @@ export default function TelemetryView() {
 
       <div className="flex flex-wrap gap-2">
         <span className="audit-chip">{kpis.length} KPIs</span>
-        <span className="audit-chip">{bars.length} mandates</span>
+        <span className="audit-chip">{bars.length} tracked metrics</span>
         <span className="audit-chip">US · AU · UK · BD</span>
       </div>
 
