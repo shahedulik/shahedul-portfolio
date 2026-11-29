@@ -8,21 +8,21 @@ export default function KpiCard({ kpi, evidenceHref }: { kpi: Kpi; evidenceHref:
   const n = useCountUp(kpi.value);
   const lines = kpi.context.split('\n');
   return (
-    <div data-testid="kpi-card" className="card p-5 flex flex-col gap-2 hover:border-data/50 transition-colors">
-      <div className="audit-label">{kpi.label}</div>
-      <div className="audit-figure text-3xl text-white">
+    <div data-testid="kpi-card" className="card p-5 flex flex-col gap-2">
+      <div className="t-label">{kpi.label}</div>
+      <div className="t-display t-figure text-3xl">
         {kpi.prefix ?? ''}{n}{kpi.suffix ?? ''}
       </div>
-      {kpi.trend ? <div className="audit-figure text-[13px] text-pos">{kpi.trend}</div> : null}
-      <div className="text-sm text-cream/90 border-t border-line/60 pt-2 space-y-1.5">
+      {kpi.trend ? <div className="t-figure t-meta">{kpi.trend}</div> : null}
+      <div className="t-body text-sm t-rule pt-2 space-y-1.5">
         {STEPS.map((step, i) => (
           <p key={step}>
-            <span className="audit-label">{step}</span>{' '}
+            <span className="t-label">{step}</span>{' '}
             {lines[i] ?? ''}
           </p>
         ))}
       </div>
-      <Link to={evidenceHref} className="text-[13px] text-data hover:text-white transition-colors">
+      <Link to={evidenceHref} className="text-[13px]">
         View evidence →
       </Link>
     </div>

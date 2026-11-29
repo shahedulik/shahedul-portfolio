@@ -15,7 +15,7 @@ export default function AppHeader() {
   const navRef = useRef<HTMLElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
   // Preserves tab labels, menu toggle, mailto CTA, CV download, and the availability line.
-  const light = ['/', '/career', '/credentials', '/ats'].includes(useLocation().pathname);
+  const light = ['/', '/telemetry', '/career', '/credentials', '/ats'].includes(useLocation().pathname);
 
   useEffect(() => {
     if (!menuOpen) return;

@@ -24,13 +24,13 @@ export default function Sparkline({ points }: { points: number[] }) {
 
   return (
     <svg viewBox={`0 0 ${w} ${h}`} className="block w-full h-auto" role="img" aria-label={`Illustrative pipeline index, 100 at month 0, ending at ${endpoint}`}>
-      <path d={d} fill="none" stroke="#8fb2c6" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
+      <path d={d} fill="none" stroke="#5A676E" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
       {indexed.map((v, i) => (
-        <text key={`${MONTHS[i] ?? i}-${v}`} x={xAt(i)} y={h - 10} textAnchor="middle" fill="#c5d4df" fontSize="11" fontFamily="Fraunces, Georgia, Times New Roman, serif">
+        <text key={`${MONTHS[i] ?? i}-${v}`} x={xAt(i)} y={h - 10} textAnchor="middle" fill="#5A676E" fontSize="11" fontFamily="Times New Roman, Times, serif">
           {MONTHS[i] ?? String(i + 1)}
         </text>
       ))}
-      <text x={xAt(lastIndex)} y={yAt(last) - 8} textAnchor="end" fill="#e6edf1" fontSize="12" fontFamily="Fraunces, Georgia, Times New Roman, serif">
+      <text x={xAt(lastIndex)} y={yAt(last) - 8} textAnchor="end" fill="#212529" fontSize="12" fontFamily="Times New Roman, Times, serif">
         {endpoint}
       </text>
     </svg>

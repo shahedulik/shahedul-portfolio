@@ -1,7 +1,14 @@
+import { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import SectionTitle from '../components/SectionTitle';
 import { AWARDS, CERTIFICATIONS, EDUCATION, MEMBERSHIPS, VENTURES } from '../data/portfolioData';
 
 export default function CredentialsView() {
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash !== '#ventures') return;
+    document.getElementById('ventures')?.scrollIntoView();
+  }, [hash]);
   // Preserves education, certification, and membership copy and the three-band layout.
   return (
     <div className="space-y-8">
@@ -41,7 +48,7 @@ export default function CredentialsView() {
         </div>
       </div>
 
-      <div>
+      <div id="ventures" className="scroll-mt-44">
         <h2 className="t-display text-lg font-bold mb-4">Ventures</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {VENTURES.map((v) => (

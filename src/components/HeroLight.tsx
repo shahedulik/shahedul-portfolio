@@ -2,7 +2,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { PROFILE } from '../data/portfolioData';
 import './HeroLight.css';
 
-const PARTNERS = ['B2B', 'Upskill Consultancy', 'Prezio Australia', 'Aetheria Alliance', 'Top 10 Startups'];
+const PARTNERS = ['B2B', 'Upskill Consultancy', 'Prezio Australia', 'Aetheria Alliance'];
 
 export default function HeroLight() {
   const navigate = useNavigate();
@@ -23,8 +23,8 @@ export default function HeroLight() {
         <nav className="hero-nav" aria-label="Hero">
           <Link to="/" aria-current="page">Home</Link>
           <Link to="/career">Experience</Link>
-          <Link to="/credentials">Startup</Link>
-          <a href={`mailto:${PROFILE.email}`}>Contact</a>
+          <Link to="/credentials#ventures">Ventures</Link>
+          <a href="mailto:shahedulik6904@gmail.com">Contact</a>
         </nav>
       </header>
       <main className="hero-main">
@@ -61,7 +61,7 @@ export default function HeroLight() {
             </button>
           </div>
           <div className="hero-partners-block">
-            <p className="hero-partners-label">Partnerships & Recognition</p>
+            <p className="hero-partners-label">Partnership</p>
             <ul className="hero-partners">
               {PARTNERS.map((name) => (
                 <li key={name}>{name}</li>

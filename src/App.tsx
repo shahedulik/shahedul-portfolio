@@ -41,7 +41,7 @@ function Shell() {
     }
   }, []);
   // Preserves gate wiring (showGate, gate-seen, gateUp, the opacity-wrapper className, and the gate mount).
-  const lightRoute = ['/', '/career', '/credentials', '/ats'].includes(location.pathname);
+  const lightRoute = ['/', '/telemetry', '/career', '/credentials', '/ats'].includes(location.pathname);
   useEffect(() => {
     if (lightRoute || gateUp) document.body.dataset.gate = 'up';
     else delete document.body.dataset.gate;
